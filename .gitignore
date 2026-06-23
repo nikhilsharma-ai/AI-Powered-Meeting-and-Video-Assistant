@@ -1,0 +1,10 @@
+.env
+vector_db/
+downloads/
+uploads/
+__pycache__/
+*.pyc
+.venv/
+*.wav
+*_converted.wav
+*_chunk_*.wav

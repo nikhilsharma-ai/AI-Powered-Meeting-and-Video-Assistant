@@ -1,0 +1,39 @@
+# AI Meeting Assistant — requirements.txt
+# Python 3.10–3.12 recommended (3.14 may need extra opentelemetry pins)
+
+# Audio / Video (FFmpeg binary required on PATH)
+yt-dlp>=2024.4.9
+
+# Speech-to-Text (fast local Whisper)
+faster-whisper>=1.1.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# PDF extraction
+pypdf>=5.0.0
+
+# LLM — LangChain + Mistral
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-mistralai>=0.1.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.2.0
+langchain-huggingface>=0.0.3
+mistralai>=0.4.0
+
+# RAG
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+huggingface-hub>=0.23.0
+opentelemetry-api>=1.42.0
+opentelemetry-sdk>=1.42.0
+opentelemetry-exporter-otlp-proto-grpc>=1.42.0
+
+# Streamlit UI
+streamlit>=1.35.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.32.0
+numpy>=1.26.0
